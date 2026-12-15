@@ -119,8 +119,9 @@ Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## 👥 Team
 
-- **Vedant Singh** – _role_
-- _add teammates_
+- **Vedant Singh** 
+- **Ananya Panday**
+- **Vaishnavi Mishra**
 
 ## 📄 License
 
